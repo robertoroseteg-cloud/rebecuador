@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Quito resiste: cinco claves para entender el triunfo de Pabel Muñoz</title>
+      <description>Rebelión · Ecuador — https://rebelion.org/quito-resiste-cinco-claves-para-entender-el-triunfo-de-pabel-munoz/</description>
+      <link>https://rebelion.org/quito-resiste-cinco-claves-para-entender-el-triunfo-de-pabel-munoz/</link>
+      <guid isPermaLink="false">faed1ee7ed1bc4d4</guid>
+      <pubDate>Wed, 02 Dec 2026 10:43:55 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebecuador/episodios/faed1ee7ed1bc4d4.mp3" length="3719376" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>Ecuador bajo la lupa internacional</title>
+      <description>Rebelión · Ecuador — https://rebelion.org/ecuador-bajo-la-lupa-internacional/</description>
+      <link>https://rebelion.org/ecuador-bajo-la-lupa-internacional/</link>
+      <guid isPermaLink="false">ac731b34c16200e2</guid>
+      <pubDate>Wed, 02 Dec 2026 10:41:43 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebecuador/episodios/ac731b34c16200e2.mp3" length="3279312" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Elecciones seccionales en el «Nuevo Ecuador» de Daniel Noboa</title>
       <description>Rebelión · Ecuador — https://rebelion.org/elecciones-seccionales-en-el-nuevo-ecuador-de-daniel-noboa/</description>
       <link>https://rebelion.org/elecciones-seccionales-en-el-nuevo-ecuador-de-daniel-noboa/</link>
@@ -150,22 +166,6 @@
       <guid isPermaLink="false">f095020ce3e8e164</guid>
       <pubDate>Tue, 27 Oct 2026 17:53:56 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebecuador/episodios/f095020ce3e8e164.mp3" length="1042992" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Palantir y EDGE Group: Los nuevos aliados del Gobierno ecuatoriano</title>
-      <description>Rebelión · Ecuador — https://rebelion.org/palantir-y-edge-group-los-nuevos-aliados-del-gobierno-ecuatoriano/</description>
-      <link>https://rebelion.org/palantir-y-edge-group-los-nuevos-aliados-del-gobierno-ecuatoriano/</link>
-      <guid isPermaLink="false">e82422a710b0137b</guid>
-      <pubDate>Sat, 24 Oct 2026 06:04:21 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebecuador/episodios/e82422a710b0137b.mp3" length="2510352" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Kimsakocha, unos cuantos hechos y algunas luces en tiempos de oscuridad</title>
-      <description>Rebelión · Ecuador — https://rebelion.org/kimsakocha-unos-cuantos-hechos-y-algunas-luces-en-tiempos-de-oscuridad/</description>
-      <link>https://rebelion.org/kimsakocha-unos-cuantos-hechos-y-algunas-luces-en-tiempos-de-oscuridad/</link>
-      <guid isPermaLink="false">a37775d056d5be67</guid>
-      <pubDate>Sat, 24 Oct 2026 06:03:40 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebecuador/episodios/a37775d056d5be67.mp3" length="14985072" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
