@@ -8,6 +8,22 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Razones y reflexiones sobre la dura derrota de Noboa</title>
+      <description>Rebelión · Ecuador — https://rebelion.org/razones-y-reflexiones-sobre-la-dura-derrota-de-noboa/</description>
+      <link>https://rebelion.org/razones-y-reflexiones-sobre-la-dura-derrota-de-noboa/</link>
+      <guid isPermaLink="false">3d3079924f2d5444</guid>
+      <pubDate>Fri, 04 Dec 2026 20:43:19 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebecuador/episodios/3d3079924f2d5444.mp3" length="1605888" type="audio/mpeg"/>
+    </item>
+    <item>
+      <title>El autoritarismo incompetente de Daniel Noboa</title>
+      <description>Rebelión · Ecuador — https://rebelion.org/el-autoritarismo-incompetente-de-daniel-noboa/</description>
+      <link>https://rebelion.org/el-autoritarismo-incompetente-de-daniel-noboa/</link>
+      <guid isPermaLink="false">cc3ec141a0603f1d</guid>
+      <pubDate>Fri, 04 Dec 2026 20:42:36 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebecuador/episodios/cc3ec141a0603f1d.mp3" length="4118688" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>¿Cómo fue que la lombriz perdió los huesos?</title>
       <description>Rebelión · Ecuador — https://rebelion.org/902249-2/</description>
       <link>https://rebelion.org/902249-2/</link>
@@ -150,22 +166,6 @@
       <guid isPermaLink="false">f00824243fd02174</guid>
       <pubDate>Sat, 31 Oct 2026 17:13:11 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebecuador/episodios/f00824243fd02174.mp3" length="7072272" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>La voluntad popular atropellada por la dictadura de Noboa</title>
-      <description>Rebelión · Ecuador — https://rebelion.org/la-voluntad-popular-atropellada-por-la-dictadura-de-noboa/</description>
-      <link>https://rebelion.org/la-voluntad-popular-atropellada-por-la-dictadura-de-noboa/</link>
-      <guid isPermaLink="false">a907c2723b72f68b</guid>
-      <pubDate>Sat, 31 Oct 2026 17:11:10 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebecuador/episodios/a907c2723b72f68b.mp3" length="549072" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>«Nuevo Ecuador»: una colonia con himno nacional</title>
-      <description>Rebelión · Ecuador — https://rebelion.org/nuevo-ecuador-una-colonia-con-himno-nacional/</description>
-      <link>https://rebelion.org/nuevo-ecuador-una-colonia-con-himno-nacional/</link>
-      <guid isPermaLink="false">23912581b5509931</guid>
-      <pubDate>Wed, 28 Oct 2026 18:18:28 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebecuador/episodios/23912581b5509931.mp3" length="2615184" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
