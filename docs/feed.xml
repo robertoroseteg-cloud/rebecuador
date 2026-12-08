@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>¿Vamos a hacer respetar nuestros derechos?</title>
+      <description>Rebelión · Ecuador — https://rebelion.org/vamos-a-hacer-respetar-nuestros-derechos/</description>
+      <link>https://rebelion.org/vamos-a-hacer-respetar-nuestros-derechos/</link>
+      <guid isPermaLink="false">6ab201c7b4230ada</guid>
+      <pubDate>Tue, 08 Dec 2026 01:48:52 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebecuador/episodios/6ab201c7b4230ada.mp3" length="1937376" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>El fraude electoral no puede quedar en la impunidad</title>
       <description>Rebelión · Ecuador — https://rebelion.org/el-fraude-electoral-no-puede-quedar-en-la-impunidad/</description>
       <link>https://rebelion.org/el-fraude-electoral-no-puede-quedar-en-la-impunidad/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">a5c5fd4e0784b8e7</guid>
       <pubDate>Thu, 12 Nov 2026 19:49:35 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebecuador/episodios/a5c5fd4e0784b8e7.mp3" length="4447296" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>La devaluación de la palabra presidencial</title>
-      <description>Rebelión · Ecuador — https://rebelion.org/la-devaluacion-de-la-palabra-presidencial/</description>
-      <link>https://rebelion.org/la-devaluacion-de-la-palabra-presidencial/</link>
-      <guid isPermaLink="false">c3dc7e8db6437bb4</guid>
-      <pubDate>Mon, 09 Nov 2026 22:15:05 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebecuador/episodios/c3dc7e8db6437bb4.mp3" length="1348992" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
