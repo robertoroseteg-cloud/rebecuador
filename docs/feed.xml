@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>«La lucha de nacionalidades indígenas por derechos históricos abarca a campesinos, obreros, profesionales, intelectuales»</title>
+      <description>Rebelión · Ecuador — https://rebelion.org/902666-2/</description>
+      <link>https://rebelion.org/902666-2/</link>
+      <guid isPermaLink="false">201bea223ce95c18</guid>
+      <pubDate>Tue, 08 Dec 2026 23:28:39 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebecuador/episodios/201bea223ce95c18.mp3" length="1649808" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>¿Vamos a hacer respetar nuestros derechos?</title>
       <description>Rebelión · Ecuador — https://rebelion.org/vamos-a-hacer-respetar-nuestros-derechos/</description>
       <link>https://rebelion.org/vamos-a-hacer-respetar-nuestros-derechos/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">8254e69aa26bfbfe</guid>
       <pubDate>Fri, 13 Nov 2026 19:32:36 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebecuador/episodios/8254e69aa26bfbfe.mp3" length="3349296" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Los impactos destructivos de la minería son eternos</title>
-      <description>Rebelión · Ecuador — https://rebelion.org/los-impactos-destructivos-de-la-mineria-son-eternos/</description>
-      <link>https://rebelion.org/los-impactos-destructivos-de-la-mineria-son-eternos/</link>
-      <guid isPermaLink="false">a5c5fd4e0784b8e7</guid>
-      <pubDate>Thu, 12 Nov 2026 19:49:35 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebecuador/episodios/a5c5fd4e0784b8e7.mp3" length="4447296" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
