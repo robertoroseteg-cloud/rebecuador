@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Daniel Noboa y el desgaste anticorreísta: ¿punto de inflexión o no retorno?</title>
+      <description>Rebelión · Ecuador — https://rebelion.org/daniel-noboa-y-el-desgaste-anticorreista-punto-de-inflexion-o-no-retorno/</description>
+      <link>https://rebelion.org/daniel-noboa-y-el-desgaste-anticorreista-punto-de-inflexion-o-no-retorno/</link>
+      <guid isPermaLink="false">e2133c9942a05208</guid>
+      <pubDate>Sun, 13 Dec 2026 04:16:51 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebecuador/episodios/e2133c9942a05208.mp3" length="1893456" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Un aniversario luctuoso en México, ¿servirá en Ecuador?</title>
       <description>Rebelión · Ecuador — https://rebelion.org/un-aniversario-luctuoso-en-mexico-servira-en-ecuador/</description>
       <link>https://rebelion.org/un-aniversario-luctuoso-en-mexico-servira-en-ecuador/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">7506bc06d2d3b773</guid>
       <pubDate>Thu, 19 Nov 2026 20:28:00 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebecuador/episodios/7506bc06d2d3b773.mp3" length="2389824" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Pescadores ecuatorianos demandarán a EE.UU. tras ser atacados en el Pacífico</title>
-      <description>Rebelión · Ecuador — https://rebelion.org/pescadores-ecuatorianos-demandaran-a-ee-uu-tras-ser-atacados-en-el-pacifico/</description>
-      <link>https://rebelion.org/pescadores-ecuatorianos-demandaran-a-ee-uu-tras-ser-atacados-en-el-pacifico/</link>
-      <guid isPermaLink="false">612aced385a062e2</guid>
-      <pubDate>Mon, 16 Nov 2026 21:56:09 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebecuador/episodios/612aced385a062e2.mp3" length="1142352" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
