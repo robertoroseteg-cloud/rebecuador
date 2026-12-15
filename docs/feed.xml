@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>«El hecho de fondo es que Ecuador vive bajo una dictadura sanguinaria, criminal, que ha desaparecido niños»</title>
+      <description>Rebelión · Ecuador — https://rebelion.org/el-hecho-de-fondo-es-que-ecuador-vive-bajo-una-dictadura-sanguinaria-criminal-que-ha-desaparecido-ninos/</description>
+      <link>https://rebelion.org/el-hecho-de-fondo-es-que-ecuador-vive-bajo-una-dictadura-sanguinaria-criminal-que-ha-desaparecido-ninos/</link>
+      <guid isPermaLink="false">6ed746a927d3bf96</guid>
+      <pubDate>Tue, 15 Dec 2026 09:59:48 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebecuador/episodios/6ed746a927d3bf96.mp3" length="7046352" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Daniel Noboa y el desgaste anticorreísta: ¿punto de inflexión o no retorno?</title>
       <description>Rebelión · Ecuador — https://rebelion.org/daniel-noboa-y-el-desgaste-anticorreista-punto-de-inflexion-o-no-retorno/</description>
       <link>https://rebelion.org/daniel-noboa-y-el-desgaste-anticorreista-punto-de-inflexion-o-no-retorno/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">c385ac160f4fbb7f</guid>
       <pubDate>Fri, 20 Nov 2026 19:58:42 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebecuador/episodios/c385ac160f4fbb7f.mp3" length="2242512" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Tiempos nuevos y nuevas oportunidades</title>
-      <description>Rebelión · Ecuador — https://rebelion.org/tiempos-nuevos-y-nuevas-oportunidades/</description>
-      <link>https://rebelion.org/tiempos-nuevos-y-nuevas-oportunidades/</link>
-      <guid isPermaLink="false">7506bc06d2d3b773</guid>
-      <pubDate>Thu, 19 Nov 2026 20:28:00 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebecuador/episodios/7506bc06d2d3b773.mp3" length="2389824" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
