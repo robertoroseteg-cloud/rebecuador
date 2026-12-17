@@ -1,5 +1,14 @@
 [
   {
+    "id": "7adcf3dacb4a35ac",
+    "titulo": "Los tres reyes magos y el nacimiento del nuevo ser humano en la mitad del mundo",
+    "fuente": "Rebelión · Ecuador",
+    "enlace": "https://rebelion.org/los-tres-reyes-magos-y-el-nacimiento-del-nuevo-hombre-en-la-mitad-del-mundo/",
+    "archivo": "7adcf3dacb4a35ac.mp3",
+    "bytes": 2489904,
+    "timestamp": 1797529982
+  },
+  {
     "id": "6ed746a927d3bf96",
     "titulo": "«El hecho de fondo es que Ecuador vive bajo una dictadura sanguinaria, criminal, que ha desaparecido niños»",
     "fuente": "Rebelión · Ecuador",
@@ -169,14 +178,5 @@
     "archivo": "5c6af35db518a0e9.mp3",
     "bytes": 631008,
     "timestamp": 1795558654
-  },
-  {
-    "id": "c385ac160f4fbb7f",
-    "titulo": "Elecciones locales contra la sombra del autoritarismo",
-    "fuente": "Rebelión · Ecuador",
-    "enlace": "https://rebelion.org/elecciones-locales-contra-la-sombra-del-autoritarismo/",
-    "archivo": "c385ac160f4fbb7f.mp3",
-    "bytes": 2242512,
-    "timestamp": 1795204722
   }
 ]

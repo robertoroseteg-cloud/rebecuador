@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Los tres reyes magos y el nacimiento del nuevo ser humano en la mitad del mundo</title>
+      <description>Rebelión · Ecuador — https://rebelion.org/los-tres-reyes-magos-y-el-nacimiento-del-nuevo-hombre-en-la-mitad-del-mundo/</description>
+      <link>https://rebelion.org/los-tres-reyes-magos-y-el-nacimiento-del-nuevo-hombre-en-la-mitad-del-mundo/</link>
+      <guid isPermaLink="false">7adcf3dacb4a35ac</guid>
+      <pubDate>Thu, 17 Dec 2026 17:53:02 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebecuador/episodios/7adcf3dacb4a35ac.mp3" length="2489904" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>«El hecho de fondo es que Ecuador vive bajo una dictadura sanguinaria, criminal, que ha desaparecido niños»</title>
       <description>Rebelión · Ecuador — https://rebelion.org/el-hecho-de-fondo-es-que-ecuador-vive-bajo-una-dictadura-sanguinaria-criminal-que-ha-desaparecido-ninos/</description>
       <link>https://rebelion.org/el-hecho-de-fondo-es-que-ecuador-vive-bajo-una-dictadura-sanguinaria-criminal-que-ha-desaparecido-ninos/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">5c6af35db518a0e9</guid>
       <pubDate>Tue, 24 Nov 2026 22:17:34 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebecuador/episodios/5c6af35db518a0e9.mp3" length="631008" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Elecciones locales contra la sombra del autoritarismo</title>
-      <description>Rebelión · Ecuador — https://rebelion.org/elecciones-locales-contra-la-sombra-del-autoritarismo/</description>
-      <link>https://rebelion.org/elecciones-locales-contra-la-sombra-del-autoritarismo/</link>
-      <guid isPermaLink="false">c385ac160f4fbb7f</guid>
-      <pubDate>Fri, 20 Nov 2026 19:58:42 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebecuador/episodios/c385ac160f4fbb7f.mp3" length="2242512" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
