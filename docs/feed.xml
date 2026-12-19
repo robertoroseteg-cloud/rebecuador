@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Informe expone la crisis de derechos humanos en Ecuador</title>
+      <description>Rebelión · Ecuador — https://rebelion.org/informe-expone-la-crisis-de-derechos-humanos-en-ecuador/</description>
+      <link>https://rebelion.org/informe-expone-la-crisis-de-derechos-humanos-en-ecuador/</link>
+      <guid isPermaLink="false">0e28b07c96e31028</guid>
+      <pubDate>Sat, 19 Dec 2026 16:56:00 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebecuador/episodios/0e28b07c96e31028.mp3" length="3899664" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Renovada codicia minera en Ecuador</title>
       <description>Rebelión · Ecuador — https://rebelion.org/renovada-codicia-minera-en-ecuador/</description>
       <link>https://rebelion.org/renovada-codicia-minera-en-ecuador/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">58122157e278f2c9</guid>
       <pubDate>Thu, 26 Nov 2026 21:22:53 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebecuador/episodios/58122157e278f2c9.mp3" length="2245248" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Desterrar la dictadura</title>
-      <description>Rebelión · Ecuador — https://rebelion.org/desterrar-la-dictadura/</description>
-      <link>https://rebelion.org/desterrar-la-dictadura/</link>
-      <guid isPermaLink="false">9ae332cb4afc8f5b</guid>
-      <pubDate>Wed, 25 Nov 2026 21:35:01 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebecuador/episodios/9ae332cb4afc8f5b.mp3" length="2341296" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
