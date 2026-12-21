@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>¿Hay condiciones para la unidad frente a las élites en Ecuador?</title>
+      <description>Rebelión · Ecuador — https://rebelion.org/hay-condiciones-para-la-unidad-frente-a-las-elites-en-ecuador/</description>
+      <link>https://rebelion.org/hay-condiciones-para-la-unidad-frente-a-las-elites-en-ecuador/</link>
+      <guid isPermaLink="false">fa21a49d4d698375</guid>
+      <pubDate>Mon, 21 Dec 2026 21:00:53 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebecuador/episodios/fa21a49d4d698375.mp3" length="2703600" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Informe expone la crisis de derechos humanos en Ecuador</title>
       <description>Rebelión · Ecuador — https://rebelion.org/informe-expone-la-crisis-de-derechos-humanos-en-ecuador/</description>
       <link>https://rebelion.org/informe-expone-la-crisis-de-derechos-humanos-en-ecuador/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">e491e274b52c5ccc</guid>
       <pubDate>Fri, 27 Nov 2026 21:04:34 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebecuador/episodios/e491e274b52c5ccc.mp3" length="5643504" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Elecciones 2026: entre el discurso local y la realidad nacional</title>
-      <description>Rebelión · Ecuador — https://rebelion.org/elecciones-2026-entre-el-discurso-local-y-la-realidad-nacional/</description>
-      <link>https://rebelion.org/elecciones-2026-entre-el-discurso-local-y-la-realidad-nacional/</link>
-      <guid isPermaLink="false">58122157e278f2c9</guid>
-      <pubDate>Thu, 26 Nov 2026 21:22:53 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebecuador/episodios/58122157e278f2c9.mp3" length="2245248" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
